@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Budget Planner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Travel Budget Planner</h1>
+  <p>Set a budget, plan each category, and log what you actually spend.</p>
+</header>
+
+<main>
+  <section class="panel trip">
+    <h2>Your trip</h2>
+    <div class="grid">
+      <label>Destination <input id="dest" placeholder="Goa"></label>
+      <label>Days <input id="days" type="number" min="1" value="5"></label>
+      <label>Travelers <input id="people" type="number" min="1" value="2"></label>
+      <label>Total budget <input id="budget" type="number" min="0" value="30000"></label>
+      <label>Currency
+        <select id="currency">
+          <option value="₹">₹ INR</option><option value="$">$ USD</option>
+          <option value="€">€ EUR</option><option value="£">£ GBP</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <section class="summary">
+    <div class="stat"><span>Budget</span><strong id="sBudget"></strong></div>
+    <div class="stat"><span>Planned</span><strong id="sPlanned"></strong></div>
+    <div class="stat"><span>Spent</span><strong id="sSpent"></strong></div>
+    <div class="stat" id="remainBox"><span>Remaining</span><strong id="sRemain"></strong></div>
+    <div class="stat"><span>Per day</span><strong id="sDay"></strong></div>
+    <div class="stat"><span>Per person</span><strong id="sPerson"></strong></div>
+    <div class="bar"><div id="bar"></div></div>
+    <p id="msg" role="status"></p>
+  </section>
+
+  <section class="panel">
+    <h2>Plan by category</h2>
+    <div id="cats"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Log an expense</h2>
+    <div class="grid">
+      <label>Category <select id="eCat"></select></label>
+      <label>What for <input id="eNote" placeholder="Train tickets"></label>
+      <label>Amount <input id="eAmt" type="number" min="0"></label>
+      <button id="addBtn" type="button">Add expense</button>
+    </div>
+    <ul id="list"></ul>
+    <p class="empty" id="empty">No expenses yet. Add your first one above.</p>
+  </section>
+
+  <div class="actions">
+    <button id="csvBtn" type="button" class="ghost">Download CSV</button>
+    <button id="resetBtn" type="button" class="ghost danger">Reset everything</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

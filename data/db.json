@@ -1,0 +1,25 @@
+{
+  "trip": {
+    "dest": "",
+    "days": 5,
+    "people": 2,
+    "budget": 30000,
+    "cur": "₹"
+  },
+  "plan": {
+    "Transport": 0,
+    "Stay": 0,
+    "Food": 0,
+    "Activities": 0,
+    "Shopping": 0,
+    "Other": 0
+  },
+  "expenses": [
+    {
+      "id": 1797090768343,
+      "cat": "Stay",
+      "note": "125",
+      "amt": 654654
+    }
+  ]
+}
